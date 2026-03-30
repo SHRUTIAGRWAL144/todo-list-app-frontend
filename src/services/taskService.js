@@ -1,7 +1,9 @@
 import axios from "axios";
 
-const TASK_API_URL = "http://localhost:3000/api/task";
-const AUTO_MOVE_API_URL = "http://localhost:3000/api/tasks";
+//const TASK_API_URL = "http://localhost:3000/api/task";
+//const AUTO_MOVE_API_URL = "http://localhost:3000/api/tasks";
+const TASK_API_URL = `${import.meta.env.VITE_API_BASE_URL}/api/task`;
+const AUTO_MOVE_API_URL = `${import.meta.env.VITE_API_BASE_URL}/api/tasks`;
 
 const getAuthToken = () => {
   return localStorage.getItem("token") || sessionStorage.getItem("token");
