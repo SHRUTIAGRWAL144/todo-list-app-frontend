@@ -1,0 +1,210 @@
+.home-container{
+  max-width:700px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+/* logout button */
+.logout-container{
+  display:flex;
+  justify-content:flex-end;
+  margin-bottom:20px;
+}
+
+.logout-btn{
+  padding:6px 12px;
+  background:#ff4d4d;
+  border:none;
+  color:white;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.logout-btn:hover{
+  background:#cc0000;
+  cursor:pointer;
+}
+
+/* form */
+.task-form{
+  display:flex;
+  gap:10px;
+  margin-bottom:25px;
+}
+
+.task-form input{
+  padding:8px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+
+.task-form input:hover{
+  border:2px solid #2f80ed;
+}
+
+.task-form input{
+  padding:8px;
+  border:1px solid #ccc;
+  border-radius:4px;
+  transition: border 0.2s ease;
+}
+
+.task-form input[type="text"]{
+  flex:1;
+}
+
+
+.task-form button{
+  padding:8px 16px;
+  background:#2f80ed;
+  color:white;
+  border:none;
+  border-radius:4px;
+}
+
+.task-form button:hover{
+  background:#1c60c9;
+  cursor:pointer;
+}
+
+.task-form button,
+.logout-btn{
+  transition: background 0.2s ease;
+}
+
+/* empty state */
+.empty-state{
+  text-align:center;
+  color:#888;
+  margin-top:40px;
+}
+
+/* task list */
+.task-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px;
+  border-bottom:1px solid #eee;
+}
+
+.task-details{
+  flex:1;
+  margin-left:10px;
+}
+
+.due-date{
+  font-size:12px;
+  color:#999;
+}
+
+.completed{
+  text-decoration:line-through;
+  color:#999;
+}
+
+.delete-btn{
+  background:none;
+  border:none;
+  color:red;
+  cursor:pointer;
+}
+
+
+/* STATUS BADGES */
+
+.status-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 8px;
+  margin-top: 4px;
+  display: inline-block;
+  color: white;
+}
+
+.status-pending {
+  background-color: #f1c40f;
+}
+
+.status-done {
+  background-color: #27ae60;
+}
+
+.status-backlog {
+  background-color: #e74c3c;
+}
+
+
+/* COMPLETED TASK */
+
+.task-completed {
+  background-color: #f2f2f2;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+
+/* OVERDUE DATE */
+
+.overdue-date {
+  color: red;
+  font-weight: bold;
+}
+
+.overdue-label {
+  color: red;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+
+/* DELETE ANIMATION */
+
+.task-item {
+  transition: all 0.3s ease;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .task-list {
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+
+}
+
+.task-error-message {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.task-form button:disabled {
+  background: #8fb8f3;
+  cursor: not-allowed;
+}
+
+.task-date {
+  display: block;
+  font-size: 12px;
+  color: #999;
+  margin-top: 4px;
+}
+
+
+.task-item input[type="checkbox"]:disabled {
+  cursor: not-allowed;
+}

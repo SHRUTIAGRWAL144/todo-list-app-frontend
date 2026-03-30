@@ -1,0 +1,154 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f5f6fa;
+}
+
+.login-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-form{
+  background:white;
+  padding:40px;
+  width:320px;
+  border-radius:8px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  display:flex;
+  flex-direction:column;
+}
+
+.login-form h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.login-form label{
+  margin-top:10px;
+  font-size:14px;
+}
+
+.login-form input{
+  padding:10px;
+  margin-top:5px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+
+.login-form button{
+  margin-top:20px;
+  padding:10px;
+  border:none;
+  background:#2f80ed;
+  color:white;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.login-form button:hover{
+  background:#1c60c9;
+}
+
+.password-wrapper{
+  position:relative;
+  display:flex;
+  align-items:center;
+}
+
+.password-wrapper input{
+  width:100%;
+}
+
+.eye-icon{
+  position:absolute;
+  right:10px;
+  cursor:pointer;
+  color:#555;
+  font-size:18px;
+}
+
+.remember-me{
+  display:flex;
+  align-items:center;
+  margin-top:12px;
+  gap:6px;
+}
+
+.remember-me label{
+  font-size:14px;
+  cursor:pointer;
+}
+
+.remember-me input{
+  accent-color: green;
+}
+
+.register-link{
+  text-align:center;
+  margin-top:15px;
+  font-size:14px;
+}
+
+.register-link a{
+  color:#2f80ed;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.register-link a:hover{
+  text-decoration:underline;
+}
+
+.error-message{
+color:red;
+font-size:14px;
+margin-bottom:10px;
+}
+
+.password-field{
+position:relative;
+display:flex;
+align-items:center;
+}
+
+.eye-icon{
+position:absolute;
+right:10px;
+cursor:pointer;
+}
+
+.remember-me{
+display:flex;
+align-items:center;
+gap:6px;
+margin:10px 0;
+}
+
+.login-form button:disabled {
+  background: #8fb8f3;
+  cursor: not-allowed;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.login-footer a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+.login-error {
+  color: red;
+  text-align: center;
+  margin-bottom: 12px;
+}
